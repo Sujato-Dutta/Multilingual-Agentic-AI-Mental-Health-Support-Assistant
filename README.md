@@ -1,6 +1,8 @@
 # 💚 Multilingual Agentic AI Mental Health Support Assistant
 
-A production-ready, multi-agent, multilingual mental health support assistant built with GROQ API. This system provides empathetic emotional support in English, Hindi, Telugu, and Bengali through a coordinated pipeline of specialized AI agents.
+A production-ready, multi-agent, multilingual mental health support assistant built with GROQ API and deployed on Streamlit Cloud. This system provides empathetic emotional support in English, Hindi, Telugu, and Bengali through a coordinated pipeline of specialized AI agents.
+
+Try it out here: https://r2tbbteyu8xswuydssvwc6.streamlit.app/
 
 > **Important Disclaimer**: This is an AI assistant for emotional support and wellbeing, NOT a substitute for professional mental health care, therapy, or medical advice. If you're experiencing a crisis, please reach out to a qualified mental health professional or crisis helpline in your area.
 
