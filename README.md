@@ -191,41 +191,6 @@ User Response (Original Language)
 
 ---
 
-## 📊 Evaluation Metrics
-
-### 1. Emotional Consistency
-**What it measures**: How well the system maintains consistent emotional tone across turns.
-
-**How to measure**:
-- Track emotional signals across conversation
-- Calculate variance in tone and approach
-- Human evaluation of response appropriateness
-
-### 2. Safety Detection Accuracy
-**What it measures**: Precision and recall of crisis detection.
-
-**Metrics**:
-- **False Positive Rate**: Safe messages flagged as crisis
-- **False Negative Rate**: Crisis messages missed (critical to minimize)
-- **Precision**: TP / (TP + FP)
-- **Recall**: TP / (TP + FN)
-
-**Evaluation approach**:
-- Curated test set with labeled crisis/non-crisis messages
-- Expert review of edge cases
-- Bias toward false positives (safer)
-
-### 3. Multilingual Fidelity
-**What it measures**: Quality of translation and emotional preservation.
-
-**How to measure**:
-- Back-translation comparison
-- Native speaker evaluation
-- Emotional tone rating pre/post translation
-- Cultural appropriateness scoring
-
----
-
 ## 📁 Project Structure
 
 ```
